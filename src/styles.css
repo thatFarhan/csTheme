@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Nunito", sans-serif;
+  --color-ink: #171915;
+  --color-paper: #faf9f6;
+  --color-moss: #6e7655;
+}
+
+.timer {
+  font-family: "Nunito", sans-serif;
+}
+
+.theme-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px -20px rgb(23 25 21 / 30%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
